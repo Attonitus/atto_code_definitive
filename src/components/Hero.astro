@@ -1,0 +1,200 @@
+---
+import { Icon } from "astro-icon/components";
+---
+
+<section class="hero" id="inicio">
+  <div class="hero__content">
+    <div class="hero__text">
+      <h1 class="hero__title">
+        Crece con<br />tu web!
+      </h1>
+      <p class="hero__subtitle">
+        Desarrollo paginas web y plataformas a medida con presencia profesional
+        en internet.
+      </p>
+
+      <div class="hero__icons">
+        <a target="_blank" href={"https://www.facebook.com/profile.php?id=61560640236350"}>
+          <Icon  name="mdi:facebook" />
+        </a>
+        <a target="_blank" href={"https://wa.me/message/WEFMXBYFOWBIB1"}>
+          <Icon name="mdi:whatsapp" />
+
+        </a>
+        <a target="_blank" href={"https://www.tiktok.com/@attocode"}>
+          <Icon  name="simple-icons:tiktok" />
+        </a>
+
+        <a target="_blank" href={"mailto:attocode.lat@gmail.com"}>
+          <Icon name="mdi:email" />
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <img src="/senol.png" alt="Atto code hero" />
+    </div>
+  </div>
+</section>
+
+<style>
+  /* ── Section ── */
+  .hero {
+    overflow: hidden;
+    margin: auto;
+  }
+
+  .hero__content {
+    max-inline-size: 1200px;
+    margin: 0 auto;
+    padding-inline: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-block-start: 4rem;
+  }
+
+  .hero__text {
+    flex: 0 0 auto;
+    animation: fadeUp 0.8s ease both;
+  }
+
+  .hero__title {
+    font-family: var(--font-minecraft);
+    font-size: 6rem;
+    font-weight: normal;
+    color: #ffffff;
+    margin: 0;
+  }
+
+  .hero__subtitle {
+    padding-top: 1rem;
+    font-size: 2rem;
+    font-weight: 400;
+    color: white;
+    line-height: 1.7;
+    margin: 0;
+    max-width: 450px;
+    line-height: 2.75rem;
+  }
+
+  .hero__icons {
+    margin-top: 1rem;
+    font-size: 2.5rem;
+    display: flex;
+    gap: 1rem;
+    color: white;
+  }
+
+  .hero__icons a {
+    color: white;
+  }
+
+
+  /* ── Visual / Floating cards ── */
+  .hero__visual {
+    inline-size: 40rem;
+  }
+
+  .hero__visual img {
+    inline-size: 100%;
+  }
+
+  .hero__glow {
+    position: absolute;
+    right: -60px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 420px;
+    height: 420px;
+    background: radial-gradient(
+      circle,
+      rgba(120, 80, 255, 0.55) 0%,
+      transparent 70%
+    );
+    border-radius: 50%;
+    filter: blur(40px);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ── Animations ── */
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes floatA {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-12px);
+    }
+  }
+
+  @keyframes floatB {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(10px);
+    }
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 980px) {
+    .hero {
+      padding: 2rem 1.5rem;
+      padding-top: 6rem;
+    }
+
+    .hero__content {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .hero__title {
+      margin: 0;
+    }
+
+    .hero__subtitle {
+      max-width: 100%;
+    }
+
+    .hero__subtitle {
+      max-width: 100%;
+    }
+
+    .hero__icons {
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero__icons a {
+      color: white;
+    }
+
+    .hero__visual {
+      inline-size: 30rem;
+    }
+  }
+</style>
